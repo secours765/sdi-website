@@ -450,5 +450,32 @@
     "processing": "Lossless PNG optimization, metadata removed, original dimensions retained",
     "width": 517,
     "height": 250
+  },
+  {
+    "file": "images/uganda-mukono-2013-vorher.webp",
+    "source": "Mukono 2013 vorher.jpg",
+    "sourceSha256": "275f498486902cf4fe9843d4bcb4cce7eae35c885c3b25e37f2a97315aa55191",
+    "processing": "WebP, Ausrichtung angewendet, ohne Hochskalieren oder Zuschnitt, EXIF/XMP/IPTC entfernt",
+    "width": 839,
+    "height": 1263,
+    "assignment": "Entwicklungsgeschichte Uganda; Zuordnung und Bildunterschrift vom Auftraggeber am 29.11.2026 bestätigt"
+  },
+  {
+    "file": "images/uganda-mukono-2015-nachher.webp",
+    "source": "Mukono 2015 nachher.jpg",
+    "sourceSha256": "f998fb84ec1128a4f17b942436ee2efafe782d108ba518c70b6645b11461c321",
+    "processing": "WebP, Ausrichtung angewendet, ohne Hochskalieren oder Zuschnitt, EXIF/XMP/IPTC entfernt",
+    "width": 809,
+    "height": 607,
+    "assignment": "Entwicklungsgeschichte Uganda; Zuordnung und Bildunterschrift vom Auftraggeber am 29.11.2026 bestätigt"
+  },
+  {
+    "file": "images/uganda-prophylaxeunterricht.webp",
+    "source": "Prohpylaxe Unterricht.jpg",
+    "sourceSha256": "73fab04099ec4bd0599609f2f3c2f7cee96b92b1773d52c2842d069feb78791c",
+    "processing": "WebP, Ausrichtung angewendet, ohne Hochskalieren oder Zuschnitt, EXIF/XMP/IPTC entfernt",
+    "width": 953,
+    "height": 715,
+    "assignment": "Entwicklungsgeschichte Uganda; Zuordnung und Bildunterschrift vom Auftraggeber am 29.11.2026 bestätigt"
   }
 ]

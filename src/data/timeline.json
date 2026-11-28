@@ -12,7 +12,15 @@
       "imageContext": "Klinikaußenbereich; auf der datierten Folie 2013 zugeordnet.",
       "presentationYear": 2015,
       "webImage": "images/uganda-2013.webp",
-      "imageCaption": "Klinikaußenbereich in Mukono"
+      "imageCaption": "Klinikaußenbereich in Mukono",
+      "additionalImages": [
+        {
+          "webImage": "images/uganda-mukono-2013-vorher.webp",
+          "imageCaption": "Mukono 2013 vor dem Umbau",
+          "imageContext": "Zwei Männer neben einem älteren Behandlungsstuhl in der Klinik in Mukono vor dem Umbau",
+          "imageFit": "contain"
+        }
+      ]
     },
     {
       "period": "2014–2015",
@@ -26,7 +34,14 @@
       "imageContext": "Klinikhof, Folie 23 ausdrücklich Oktober 2014; kein bestätigtes Vorher-nachher-Paar.",
       "presentationYear": 2015,
       "webImage": "images/uganda-2014.webp",
-      "imageCaption": "Klinikhof in Mukono im Oktober 2014"
+      "imageCaption": "Klinikhof in Mukono im Oktober 2014",
+      "additionalImages": [
+        {
+          "webImage": "images/uganda-mukono-2015-nachher.webp",
+          "imageCaption": "Mukono 2015 nach dem Umbau",
+          "imageContext": "Behandlungsstuhl und zahnmedizinische Ausstattung im renovierten Behandlungsraum in Mukono"
+        }
+      ]
     },
     {
       "period": "2017–2018",
@@ -91,7 +106,14 @@
       "presentationYear": null,
       "eventYear": null,
       "webImage": "images/galerie-uganda-03.webp",
-      "imageCaption": "Ausbau des Prophylaxeprogramms"
+      "imageCaption": "Ausbau des Prophylaxeprogramms",
+      "additionalImages": [
+        {
+          "webImage": "images/uganda-prophylaxeunterricht.webp",
+          "imageCaption": "Prophylaxeunterricht",
+          "imageContext": "Schulkinder sitzen beim Prophylaxeunterricht auf einer Wiese vor Schulgebäuden"
+        }
+      ]
     }
   ],
   "cameroon": [
