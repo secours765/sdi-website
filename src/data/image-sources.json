@@ -477,5 +477,13 @@
     "width": 953,
     "height": 715,
     "assignment": "Entwicklungsgeschichte Uganda; Zuordnung und Bildunterschrift vom Auftraggeber am 29.11.2026 bestätigt"
+  },
+  {
+    "file": "images/dental-emt.webp",
+    "source": "Dental EMT.jpg",
+    "sourceSha256": "f5f9642b9d129078d533f6c4a14fb9a62c39352a9a6ba9485e4cfaf59c4a89e2",
+    "processing": "Lossless WebP; original aspect ratio and colors retained; EXIF/XMP/IPTC removed",
+    "width": 452,
+    "height": 192
   }
 ]
