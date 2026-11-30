@@ -24,3 +24,11 @@ Verwendetes Original: `Dental EMT.jpg`, 452 × 192 Pixel. Die im bisherigen Entw
 - Texte, Bildpfade/Alternativtexte und Links aller 15 Inhaltsseiten gegen den sauberen Produktionsbuild verglichen. Ausschließlich der neue Startseitenbereich und der ausgeschriebene Organisationsname sind inhaltlich hinzugekommen.
 
 Der Pull Request und der anschließende Pages-Lauf dokumentieren die Veröffentlichung. Die tatsächliche Live-Seite ist nach erfolgreichem Deployment erneut zu prüfen; die hier festgehaltenen lokalen Ergebnisse allein bestätigen keine Veröffentlichung.
+
+## Nachfolgende Gestaltungskorrektur des Pressebereichs
+
+Am 30.11.2026 ausdrücklich beauftragt und zur direkten Veröffentlichung freigegeben: Ausschließlich „Unterstützung transparent machen“ erhält die vorhandene kleine rote `eyebrow`-Typografie statt der großen Hauptüberschrift. Der gesamte Presseabschnitt nutzt `--light` (#f4f7f6), mit 40 Pixeln Innenabstand beziehungsweise 24/20 Pixeln auf schmalen Bildschirmen. Das Aufklappfeld „Berichte und Presse“ nutzt `--green` (#214f44) mit weißer Schrift, auch beim Darüberfahren. Pflegeort ausschließlich `src/pages/index.astro`.
+
+Diese Korrektur ersetzt die vorherige Vorgabe einer großen Presseüberschrift. „Zusammenarbeit fördern“ und alle übrigen Bereiche behalten ihre Gestaltung. Dokumente, Links und Aufklappfunktion bleiben erhalten.
+
+Prüfung dieses Änderungsstands: Inhaltsprüfung, Produktionsbuild und 648 interne Ziele bestanden. Edge-Browser- und Sichtprüfung bei 1440, 768 und 390 Pixeln für geöffnetes und geschlossenes Pressefeld; Tastatur- und Mausbedienung, Kontrast, Farben und Schriftgröße gegen die bestehenden Gestaltungselemente geprüft. Keine Überläufe, JavaScript-Seitenfehler oder axe-WCAG-A/AA-Verstöße. Tatsächlicher PDF-Download und PDF-Abruf einschließlich SHA-256 erfolgreich. Berechnete Gestaltung des vollständigen Zusammenarbeitsbereichs bei allen drei Breiten mit der bisherigen Live-Seite verglichen: unverändert. Texte, Bildpfade/Alternativtexte und Links aller 15 Inhaltsseiten gegen die bisherige Live-Website verglichen: identisch. Der Produktionslauf und die anschließende Live-Kontrolle gehören zum Veröffentlichungsabschluss.
