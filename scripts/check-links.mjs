@@ -13,7 +13,11 @@ for(const file of html){
  assert(!/localhost|127\.0\.0\.1|[A-Z]:\\(?:Users|Windows)|file:\/\/|Abnahmehinweis|Noch nicht veröffentlicht|zur Abnahme ergänzt/i.test(source),'Entwurfs-/Rechnerdaten: '+file);
  assert.equal($('html').attr('lang'),'de',file);
  assert.equal($('h1').length,1,'Genau eine H1: '+file);
- assert.equal($('a[href^="mailto:"],a[href*="mitmachen"]').length,0,'Entfernte Aktionslinks: '+file);
+ assert.equal($('a[href*="mitmachen"]').length,0,'Entfernte Mitarbeitlinks: '+file);
+ const footerContact=$('.site-footer .contact-email');
+ assert.equal(footerContact.find('a[href="mailto:peter.mentges@t-online.de"]').length,1,'Footer-E-Mail: '+file);
+ assert.equal(footerContact.find('a[href="tel:+491727231825"]').length,1,'Footer-Telefon: '+file);
+ assert.equal(footerContact.find('a[href="https://www.secoursdentaire.de"]').length,1,'Footer-Website: '+file);
  assert.equal($('.draft-bar').length,0,'Entwurfsleiste');
  assert(!$('select option').toArray().some(el=>$(el).text()==='Mitmachen'),'Entfernte Kategorie');
  const title=$('title').text(),description=$('meta[name="description"]').attr('content');

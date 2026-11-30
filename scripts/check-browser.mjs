@@ -60,7 +60,8 @@ assert.equal(await page.locator('#lightbox-count').textContent(),'2 / '+ugandaPh
 await page.keyboard.press('ArrowLeft');
 assert.equal(await page.locator('#lightbox-count').textContent(),'1 / '+ugandaPhotoCount);
 await page.keyboard.press('Escape');
-assert.equal(await page.locator('a[href^="mailto:"],a[href*="mitmachen"]').count(),0);
+assert.equal(await page.locator('a[href*="mitmachen"]').count(),0);
+assert.equal(await page.locator('.site-footer a[href="mailto:peter.mentges@t-online.de"]').count(),1);
 await page.goto(base);await page.keyboard.press('Tab');
 assert.equal(await page.locator('.skip-link').evaluate(el=>el===document.activeElement),true);
 await page.keyboard.press('Enter');assert.equal(new URL(page.url()).hash,'#inhalt');
