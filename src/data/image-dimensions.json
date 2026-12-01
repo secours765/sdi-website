@@ -546,5 +546,13 @@
   "images/dental-emt.webp": {
     "width": 452,
     "height": 192
+  },
+  "images/dental-emt-mobile-klinik.webp": {
+    "width": 1024,
+    "height": 768
+  },
+  "images/dental-emt-vial-chios.webp": {
+    "width": 1400,
+    "height": 921
   }
 }
