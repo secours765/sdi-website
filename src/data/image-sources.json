@@ -501,5 +501,21 @@
     "processing": "WebP, orientation applied, maximum width 1400px, EXIF/XMP/IPTC removed",
     "width": 1400,
     "height": 921
+  },
+  {
+    "file": "images/galerie-kamerun-mobile-unit.webp",
+    "source": "Mobile Unit.jpg",
+    "sourceSha256": "6527e9add2c723e693b670f2ff52e8f3e499156a6aa7cbb26576f0dbb8a77c6c",
+    "processing": "WebP, dark scan border trimmed, orientation applied, EXIF/XMP/IPTC removed; original retained",
+    "width": 1600,
+    "height": 1059
+  },
+  {
+    "file": "images/galerie-kamerun-mobile-unit-thumb.webp",
+    "source": "Mobile Unit.jpg",
+    "sourceSha256": "6527e9add2c723e693b670f2ff52e8f3e499156a6aa7cbb26576f0dbb8a77c6c",
+    "processing": "WebP, dark scan border trimmed, orientation applied, EXIF/XMP/IPTC removed; original retained",
+    "width": 600,
+    "height": 397
   }
 ]
