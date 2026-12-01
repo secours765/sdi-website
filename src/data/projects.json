@@ -37,7 +37,7 @@
     "slug": "kamerun",
     "name": "Kamerun",
     "location": "Kamerun",
-    "status": "Langjähriges Projekt",
+    "status": "Langjähriges abgeschlossenes Projekt",
     "image": "images/kamerun-team.webp",
     "imageCaption": "Aufnahme beim Beginn der Zusammenarbeit und Eröffnung der Kliniken in Kumba und Manyemen mit Dr. Guignard",
     "summary": "Langjährige zahnmedizinische Zusammenarbeit, getragen von persönlichem Austausch und Unterstützung vor Ort.",
@@ -50,14 +50,14 @@
       {
         "src": "images/kamerun-raum.webp",
         "thumb": "images/kamerun-raum-thumb.webp",
-        "alt": "Historischer Behandlungsraum aus dem Kamerun-Projekt",
-        "caption": "Ein Behandlungsraum in den historischen Projektunterlagen."
+        "alt": "Behandlungsraum aus dem Kamerun-Projekt",
+        "caption": "Ein Behandlungsraum in den Projektunterlagen."
       },
       {
         "src": "images/kamerun-behandlung.webp",
         "thumb": "images/kamerun-behandlung-thumb.webp",
-        "alt": "Historische Aufnahme einer zahnmedizinischen Behandlung in Kamerun",
-        "caption": "Zahnmedizinische Zusammenarbeit vor Ort. Historische Aufnahme."
+        "alt": "Zahnmedizinische Behandlung in Kamerun",
+        "caption": "Zahnmedizinische Zusammenarbeit vor Ort."
       },
       {
         "src": "images/kamerun-team.webp",

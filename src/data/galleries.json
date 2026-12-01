@@ -2,13 +2,13 @@
   {
     "slug": "kamerun",
     "name": "Kamerun",
-    "status": "Langjähriges Projekt",
-    "intro": "Historische Einblicke in Behandlungsräume und Begegnungen aus dem Kamerun-Projekt. Die Fotos sind aus älteren Diaaufnahmen entstanden; genaue Aufnahmejahre sind nicht gesichert.",
+    "status": "Langjähriges abgeschlossenes Projekt",
+    "intro": "Einblicke in Behandlungsräume und Begegnungen aus dem Kamerun-Projekt. Die ersten sieben Bilder stammen aus den Jahren 1990–1992 und wurden aus Diaaufnahmen erstellt. Für das zusätzliche Bild „Mobile Unit“ ist kein Aufnahmejahr gesichert.",
     "photos": [
       {
         "src": "images/galerie-kamerun-01.webp",
         "thumb": "images/galerie-kamerun-01-thumb.webp",
-        "alt": "Historischer Behandlungsraum in Kamerun.",
+        "alt": "Behandlungsraum in Kamerun.",
         "caption": "Zahnklinik vor der Erneuerung"
       },
       {
@@ -46,6 +46,12 @@
         "thumb": "images/galerie-kamerun-07-thumb.webp",
         "alt": "Begegnung vor der Zahnklinik.",
         "caption": "Team vor dem Eingang"
+      },
+      {
+        "src": "images/galerie-kamerun-mobile-unit.webp",
+        "thumb": "images/galerie-kamerun-mobile-unit-thumb.webp",
+        "alt": "Personen vor einem Fahrzeug der mobilen Zahnklinik in Kamerun",
+        "caption": "Mobile Unit"
       }
     ]
   },
