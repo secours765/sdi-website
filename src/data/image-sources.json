@@ -485,5 +485,21 @@
     "processing": "Lossless WebP; original aspect ratio and colors retained; EXIF/XMP/IPTC removed",
     "width": 452,
     "height": 192
+  },
+  {
+    "file": "images/dental-emt-mobile-klinik.webp",
+    "source": "Mobile Klinik.jpg",
+    "sourceSha256": "39208faf7bbd69b52af9fb17167d55f70a387ddc38960e7837687e4e6d8dccab",
+    "processing": "WebP, orientation applied, maximum width 1400px, EXIF/XMP/IPTC removed",
+    "width": 1024,
+    "height": 768
+  },
+  {
+    "file": "images/dental-emt-vial-chios.webp",
+    "source": "Flüchtlingslager Vial in Chios.jpg",
+    "sourceSha256": "b2989b98659d35073469db8bf7c821556929cf564a40dc2917b5579321c1a0f8",
+    "processing": "WebP, orientation applied, maximum width 1400px, EXIF/XMP/IPTC removed",
+    "width": 1400,
+    "height": 921
   }
 ]
